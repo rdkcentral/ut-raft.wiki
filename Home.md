@@ -9,3 +9,5 @@ Key components in **ut-raft** include:
 4. **interactiveShell.py**: Provides a shell environment to interact with the system, useful for manual test execution or troubleshooting.
 
 The repository integrates with other testing tools, such as [UT_CORE](https://github.com/rdkcentral/ut-core), to manage and run tests, making it suitable for both C and Python-based testing environments.
+
+[Getting Started Guide for ut-raft & python_raft setup can be found here](https://github.com/rdkcentral/ut-raft/wiki/Guide-for-Setting-up-the-Python-RAFT-Testing-Suite)

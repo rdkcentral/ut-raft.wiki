@@ -32,7 +32,7 @@ class utHelperClass(testController):
     # ... (Other methods) ...
 ```
 
-**Initialization**
+## **Initialization**
 
 To use the `utHelperClass`, create an instance by providing the following arguments:
 
@@ -40,7 +40,7 @@ To use the `utHelperClass`, create an instance by providing the following argume
 * `qcId`: A string representing the quality control identifier.
 * `log` (optional): A `logModule` object for logging. If not provided, a default logger is created.
 
-**Key Functionalities**
+## **Key Functionalities**
 
 * **Device Interaction:**
     * `waitForBoot()`: Pings the device under test ("dut") to check if it's online and logs the boot time.

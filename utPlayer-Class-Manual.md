@@ -1,10 +1,8 @@
-## utPlayer Class Manual
-
-**Overview**
+## **Overview**
 
 The `utPlayer` class provides a simplified interface for controlling media playback during automated testing. It primarily uses GStreamer to manage media streams but can be extended to support other playback tools.
 
-**Class Definition**
+## **Class Definition**
 
 ```python
 class utPlayer():
@@ -42,7 +40,7 @@ class utPlayer():
         # ... (Stop logic) ...
 ```
 
-**Initialization**
+## **Initialization**
 
 To use the `utPlayer` class, you first need to create an instance of it. The constructor takes the following arguments:
 
@@ -50,14 +48,14 @@ To use the `utPlayer` class, you first need to create an instance of it. The con
 * `playerTool` (optional): A dictionary specifying the playback tool and any prerequisite commands. Defaults to `{'tool': 'gstreamer', 'prerequisites':[]}`.
 * `log` (optional): A `logModule` object for logging purposes. If not provided, a default logger will be created.
 
-**Methods**
+## **Methods**
 
 The `utPlayer` class has two main methods:
 
 * `play(streamFile)`: Starts the playback of the specified media file. The `streamFile` argument should be the full path to the media file.
 * `stop()`: Stops the current media playback.
 
-**Example Usage**
+### **Example Usage**
 
 ```python
 # Create an instance of the utPlayer class
@@ -72,11 +70,11 @@ player.play("/tmp/audioTest.mp3")
 player.stop()
 ```
 
-**Extending the Class**
+### **Extending the Class**
 
 The `utPlayer` class can be extended to support other playback tools besides GStreamer. To do this, you can subclass `utPlayer` and override the `play()` and `stop()` methods to implement the specific logic for the new tool.
 
-**Notes**
+### **Notes**
 
 * The current implementation assumes that the media playback is blocking, meaning the `play()` method will not return until the playback is finished or an error occurs.
 * The `stop()` method sends a CTRL-C signal to stop the GStreamer playback. This might need to be adjusted for other playback tools.

@@ -1,10 +1,8 @@
-## utFileMonitor User Manual
-
-**1. Introduction**
+## **1. Introduction**
 
 The `utFileMonitor` class is a Python utility designed to monitor log files and execute a callback function whenever new lines are added to the file. This is particularly useful in scenarios where you need to react to events logged in a file in real-time.
 
-**2. Dependencies**
+## **2. Dependencies**
 
 Before using `utFileMonitor`, ensure you have the following dependencies installed:
 
@@ -12,7 +10,7 @@ Before using `utFileMonitor`, ensure you have the following dependencies install
 * `framework.core.commandModules.consoleInterface`
 * `interactiveShell`
 
-**3. Class Initialization**
+## **3. Class Initialization**
 
 To use the `utFileMonitor` class, you first need to create an instance of it. The constructor takes the following arguments:
 
@@ -30,7 +28,7 @@ result = shell.open()
 file_monitor = utFileMonitor(shell, "/path/to/logfile.txt", my_callback_function)
 ```
 
-**4. Callback Function**
+## **4. Callback Function**
 
 The callback function you provide will be invoked whenever new lines are appended to the monitored log file. This function should handle the processing of the new log data.
 
@@ -48,7 +46,7 @@ def my_callback_function(new_lines):
   print(f"New lines detected: {new_lines}")
 ```
 
-**5. Starting the Monitor**
+## **5. Starting the Monitor**
 
 Once you have created an instance of `utFileMonitor`, you can start the monitoring process by calling the `start()` method. This will spawn a new thread that continuously monitors the log file for changes.
 
@@ -58,7 +56,7 @@ Once you have created an instance of `utFileMonitor`, you can start the monitori
 file_monitor.start()
 ```
 
-**6. Stopping the Monitor**
+## **6. Stopping the Monitor**
 
 To stop the monitoring process, you can call the `stop()` method. This will signal the monitoring thread to exit gracefully.
 
@@ -68,7 +66,7 @@ To stop the monitoring process, you can call the `stop()` method. This will sign
 file_monitor.stop()
 ```
 
-**7. Waiting for the Monitor**
+## **7. Waiting for the Monitor**
 
 If you need to wait for the monitoring thread to finish before proceeding, you can use the `join()` method. This will block the calling thread until the monitoring thread has completed.
 
@@ -78,11 +76,11 @@ If you need to wait for the monitoring thread to finish before proceeding, you c
 file_monitor.join()
 ```
 
-**8. Example Usage**
+## **8. Example Usage**
 
 The provided code includes an example usage scenario in the `if __name__ == '__main__':` block. This demonstrates how to create an instance of `utFileMonitor`, start the monitoring process, and stop it after a certain time.
 
-**9. Additional Notes**
+## **9. Additional Notes**
 
 * The `utFileMonitor` class uses the `stat` and `tail` commands to monitor the log file. Ensure these commands are available in the console environment.
 * The monitoring thread checks for new lines every 0.1 seconds. You can adjust this interval by modifying the `time.sleep(0.1)` call in the `monitorFile` method.

@@ -1,6 +1,4 @@
-## utHelperClass Manual
-
-**Overview**
+## **Overview**
 
 The `utHelperClass` module provides a collection of helper functions designed to streamline unit testing, particularly for embedded systems or devices. It extends the `testController` class and offers functionalities for device interaction, file management, and log manipulation.
 

@@ -8,11 +8,11 @@ Once the provided `install.sh` script has been run, the directory structure will
 
 ```bash
 host
-├── python_venv          # Python virtual environment for dependencies
+├── python_venv          # Python virtual environment for dependencies (created by install.sh)
 └── tests
     ├── configs          # Test-specific configuration files
     ├── helpers          # Module-specific helper scripts
-    └── raft             # Cloned RAFT framework (in .gitignore)
+    └── raft             # Cloned RAFT framework (in .gitignore) (created by install.sh)
         ├── docs
         ├── examples
         ├── framework
@@ -21,7 +21,7 @@ host
     ├── testa.py         # Example test file A
     ├── testb.py         # Example test file B
     └── testc.py         # Example test file C
-├── install.sh           # Script to install dependencies & clone RAFT
+├── install.sh           # Script to install dependencies & clone RAFT & plugins
 └── activate_venv.sh     # Script to activate the Python virtual environment
 ```
 

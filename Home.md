@@ -7,7 +7,7 @@ Key components in **ut-raft** include:
 2. **configRead.py**: This script is responsible for reading configurations from YAML or other settings files, ensuring the tests are configured properly before execution.
 3. **ut_menu_navigator.py**: It navigates through `ut-core` test menus, especially for test cases defined in specific profiles.
 4. **interactiveShell.py**: Provides a shell environment to interact with the system, useful for manual test execution or troubleshooting.
-5. **utFileMonitor.py**: Provides a class for monitoring log files and triggering actions when changes occur.
+5. **utFileMonitor.py**: Provides a class for monitoring log files and triggering actions when changes occur see [utFileMonitor-Manual](https://github.com/rdkcentral/ut-raft/wiki/utFileMonitor-Manual)
 
 The repository integrates with other testing tools, such as [UT_CORE](https://github.com/rdkcentral/ut-core), to manage and run tests, making it suitable for both C and Python-based testing environments.
 

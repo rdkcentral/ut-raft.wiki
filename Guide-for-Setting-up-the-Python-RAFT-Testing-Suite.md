@@ -55,7 +55,7 @@ This ensures all dependencies are available.
 
 #### **Step 3: Configuring `deviceConfig` and `config.yaml` Files**
 
-You must create and configure your `deviceConfig.yml` and `config.yaml` files as required for your platform. These files contain internal settings for your test environment and should be placed in the `configs/` directory. For examples of these configuration files, refer to the [example_device_config.yml](https://github.com/rdkcentral/python_raft/blob/master/examples/configs/example_device_config.yml).
+You must create and configure your `deviceConfig.yml` and `config.yaml` files as required for your platform. These files contain internal settings for your test environment and should be placed in the `configs/` directory. For examples of these configuration files, refer to the [example_device_config.yml](https://github.com/rdkcentral/python_raft/blob/master/examples/configs/example_device_config.yml) and [example_rack_config.yml](https://github.com/rdkcentral/python_raft/blob/master/examples/configs/example_rack_config.yml), places these files in the `test/configs` directory.
 
 ### **Step 4: Writing Test Scripts**
 

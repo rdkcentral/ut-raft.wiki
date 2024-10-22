@@ -210,5 +210,5 @@ After writing your test scripts, run them as follows:
 2. **Run individual tests:**
    ```bash
    cd tests
-   ./testa.py --config config.yaml --deviceConfig deviceConfig.yaml
+   ./testa.py --config ./configs/config.yaml --deviceConfig ./configs/deviceConfig.yaml
    ```

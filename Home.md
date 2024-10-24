@@ -1,6 +1,6 @@
-Welcome to the ut-raft wiki!
+## Welcome to the ut-raft wiki!
 
-The **ut-raft** repository on GitHub is part of the RAFT (Rapid Application For Test) testing framework designed for engineering tests. It is a **Python-based** modular and configuration-driven framework, primarily used to support **ut-core**, which is another testing suite. This framework helps execute low-level tests with clear molecularity, allowing for flexible test case creation, navigation, and execution.
+The **ut-raft** repository is part of the **RAFT** ([Rapid Application For Test Framework](https://github.com/rdkcentral/python_raft)) testing framework designed for engineering tests. It is a **Python-based** modular and configuration-driven framework, primarily used to support [ut-core](https://github.com/rdkcentral/ut-core/wiki), which is another testing suite. This framework helps execute low-level tests with clear molecularity, allowing for flexible test case creation, navigation, and execution.
 
 Key components in **ut-raft** include:
 1. [utSuiteNavigator.py](https://github.com/rdkcentral/ut-raft/wiki/utCFramework-Manual-(utSuiteNavigator.py)): Handles the execution and navigation of `ut-core` test suites, enabling dynamic test management across different modules.

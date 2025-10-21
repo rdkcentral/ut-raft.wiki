@@ -1,6 +1,6 @@
 ## **Guide for Setting up the Python RAFT Testing Suite**
 
-This guide will walk you through setting up the Python RAFT testing suite using the provided `install.sh` and `activate_venv.sh` scripts. It outlines how to structure and place your tests, with an example test based on the RAFT framework’s SSH test.
+This guide will walk you through setting up the Python RAFT testing suite using the provided `install.sh` and `activate_venv.sh` scripts, these are under the `examples/host` directory. It outlines how to structure and place your tests, with an example test based on the RAFT framework’s SSH test.
 
 ### **Directory Layout After Installation**
 
@@ -31,7 +31,7 @@ host
 
 1. Navigate to the `host` directory:
    ```bash
-   cd /path/to/host
+   cd ut-raft/examples/host/tests
    ```
 
 2. Run the installation script:

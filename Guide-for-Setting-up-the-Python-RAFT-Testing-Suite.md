@@ -57,6 +57,8 @@ This ensures all dependencies are available.
 
 You must create and configure your `deviceConfig.yml` and `config.yaml` files as required for your platform. These files contain internal settings for your test environment and should be placed in the `configs/` directory. For examples of these configuration files, refer to the [example_device_config.yml](https://github.com/rdkcentral/python_raft/blob/master/examples/configs/example_device_config.yml) and [example_rack_config.yml](https://github.com/rdkcentral/python_raft/blob/master/examples/configs/example_rack_config.yml), places these files in the `test/configs` directory.
 
+**Note:** The console entries in example_rack_config.yml are examples only. Update them to match the connection methods available in your test environment. The default entry is the name of the default console session and does not indicate that Serial is required or recommended. If the DUT is accessed through SSH, configure the default console with type: ssh and provide the appropriate DUT IP address, port, username, and credentials. Ensure that the console name and connection type match what the test cases expect.
+
 ### **Step 4: Writing Test Scripts**
 
 After setup, place your test scripts in the `tests/` directory e.g. `testa.py`, `testb.py`, testc.py`. 
